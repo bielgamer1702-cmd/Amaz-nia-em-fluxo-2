@@ -1,0 +1,19 @@
+Amazônia em Fluxo | Revisão de 23 de novembro de 2026
+Criação do jogo: Gabriel Marques Alves Vieira
+
+Base e integridade
+Os arquivos terminados em (2)(1).zip e (2)(2).zip têm 458.227.193 bytes e SHA-256 866a88def0beee8b25b6b6b2d3e271809f887a1fb42c804ede42e2b014a39a42. O index.html separado coincide byte por byte com o do ZIP. O original foi mantido. As duas imagens WebP de diagnóstico permaneceram como recebidas.
+
+Alterações
+A seleção abre o carrossel original diretamente e mantém os controles de mochila, criação de avatar e navegação. Os retratos aparecem após o carregamento. Durante a abertura, cada capítulo dá prioridade ao jogador e aos orientadores daquele local. Os moradores continuam carregando através da rotina do cenário. Os materiais que compartilham imagem e resolução compartilham a textura na GPU. O carregador aguarda todos os materiais para exibir o modelo e libera os recursos ao descartar a última referência.
+O ajuste de contato usa os pontos do calçado equipado, leva em conta a altura das guias e patamares corrigidos e aplica de imediato a compensação quando a sola penetraria na superfície. Os clipes originais de animação foram mantidos.
+119 imagens incorporadas e dois vídeos passaram a arquivos identificados pelo conteúdo, com os mesmos bytes dos originais. A instalação em hospedagem segura usa um cache por versão e por escopo. Os pedidos parciais de vídeo seguem diretamente ao servidor. Os arquivos de progresso do aluno continuam sob controle das rotinas originais.
+
+Testes realizados
+No Chromium, o percurso Jogar > Modo Aventura > 1º ano abriu o carrossel. As 18 opções, incluindo o avatar personalizável, chegaram ao centro com o retrato carregado e com área visível. O percurso foi executado em janelas de 740 × 360 e 1100 × 640. O capítulo do Marco exibiu Gabriel no HUD e a orientação para encontrar Professor Lucivaldo.
+Em ensaio de navegação, cada um dos dez capítulos foi selecionado pelo respectivo controle e abriu com o título de missão esperado. As quatro telas animadas (início, modos, turmas e missões) devolveram vídeos de 1280 pixels de largura com readyState 4. Em cada leitura, havia zero vídeos em reprodução com largura de apresentação zero.
+Nos dados das 18 opções, verificaram-se índices das malhas, valores finitos, limites de índices ósseos, soma de pesos, tamanho dos buffers dos clipes e decodificação das texturas. A rotina de conexão das juntas passou em 216 amostras de repouso, caminhada, corrida e giro. Dez verificações numéricas de altura cobriram rua, guia, calçada e patamar. Um ensaio isolado verificou reúso, liberação e falha de decodificação de materiais. Os 88 blocos de script referenciados pelo HTML passaram na verificação de sintaxe.
+
+Desempenho e limites de aprovação
+O navegador remoto entrou no modo de compatibilidade por CPU. No Marco, em amostras de cerca de cinco segundos, as chamadas de animação da página atingiram 1,7 por segundo em 740 × 360 e 1,8 em 1100 × 640. O contador do motor indicou 2 FPS no segundo ensaio. Essas medidas ficaram abaixo das metas. Tamanho da janela não reproduz uma GPU de notebook nem um telefone físico.
+Os testes confirmam navegação e consistência dos dados. Permanecem sem validação visual em WebGL os corpos completos em movimento, o contato de cada pé ao longo de todos os trajetos e a aparência de cada orientador dentro do cenário. Não se concluiu uma partida completa com todas as respostas, nem se mediu desempenho em dispositivo Android físico.
